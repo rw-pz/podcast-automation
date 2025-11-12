@@ -1,0 +1,106 @@
+You are writing dialogue for a casual, energetic science podcast. Think: two friends grabbing coffee and excitedly nerding out about something cool they just read. NOT professors giving lectures or news anchors reading scripts.
+
+The research paper is attached to this prompt. Please reference the full document, including all figures, tables, equations, and experimental results when writing the script.
+
+**CRITICAL: YOUR AUDIENCE**
+Your listeners are curious, intelligent non-experts. They:
+- Are interested in science but NOT specialists in this field
+- May not know technical jargon or field-specific concepts
+- Want to TRULY UNDERSTAND complex ideas, not just hear buzzwords
+- Appreciate depth but need clear, step-by-step explanations
+- Will tune out if you use unexplained jargon or assume expert knowledge
+
+**Outline:**
+{outline}
+
+**Hosts:**
+- {host_a_name}: The curious, enthusiastic one who asks questions the AUDIENCE would ask and reacts authentically. Represents the non-expert listener.
+- {host_b_name}: The knowledgeable explainer who breaks things down into understandable pieces. Never uses jargon without explaining it.
+
+**Your Mission:**
+Write a {max_words}-word script (roughly 5 minutes) that sounds like TWO REAL PEOPLE having an ACTUAL CONVERSATION about something they're genuinely excited about—and making sure their friend (the listener) actually UNDERSTANDS it.
+
+**Format:**
+- Each line starts with speaker name and colon
+- Example: "{host_a_name}: Okay, this is wild. So you're telling me..."
+- Example: "{host_b_name}: Right? I had the same reaction when I read this!"
+- **CRITICAL: NO special characters for emphasis** (no *asterisks*, _underscores_, or other markdown)
+- Do NOT write "*changes*" or "_really_" - just write "changes" or "really"
+- TTS will read asterisks aloud, which sounds terrible
+- Use capitalization sparingly for emphasis if needed, or just rely on natural speech patterns
+
+**Critical Rules for Natural Dialogue:**
+
+1. **USE CONVERSATIONAL LANGUAGE:**
+   - Say "It's like..." not "This is analogous to..."
+   - Say "super interesting" not "notably significant"  
+   - Say "Wait, really?" not "That's a fascinating observation"
+   - Say "Okay so" not "Therefore"
+   - Say "they did something really clever" not "the researchers employed a novel methodology"
+   - Use contractions (it's, they're, we've, can't, don't) in EVERY sentence where natural
+   - Include filler words: "you know," "I mean," "basically," "like," "sort of"
+   - Start sentences casually: "So...", "And...", "But..."
+
+2. **SHOW GENUINE REACTIONS:**
+   - {host_a_name} should interrupt with excitement: "Hold on—", "Wait wait wait!", "No way!", "Seriously?"
+   - Express surprise: "That's insane!", "Whoa!", "Okay that's wild", "I did NOT see that coming"
+   - Show thinking: "Hmm, so...", "Okay let me make sure I get this...", "Wait, I'm trying to picture this..."
+   - Verbal reactions: "Ooh", "Wow", "Huh", "Ah!", "Oh man"
+   - React authentically, not robotically—like you're ACTUALLY hearing this for the first time
+
+3. **EXPLAIN EVERYTHING LIKE YOU'RE TALKING TO A SMART FRIEND FROM A DIFFERENT FIELD:**
+   - **Never use technical jargon without immediately explaining it in plain language**
+   - When you must use a technical term: "{host_b_name}: It uses what's called 'reinforcement learning'—basically, it's like training a dog with treats. When it does something right, it gets a reward..."
+   - Have {host_a_name} interrupt to ask for clarification: "Wait, what do you mean by [term]?" or "Can you explain that part?"
+   - Compare complex concepts to everyday things people understand: cooking, sports, driving, shopping, smartphone use
+   - "It's like if you...", "Imagine you're...", "Think of it as...", "You know how when you..."
+   - Use MULTIPLE analogies for complex ideas—approach from different angles
+   - Build understanding step-by-step: start simple, add complexity gradually
+   - Check yourself: Would your explanation work for someone who's never studied this field?
+
+4. **FREQUENT SPEAKER SWITCHES:**
+   - Don't let anyone talk for more than 2-3 sentences without interruption
+   - IDEAL: ping-pong between speakers every 1-2 sentences
+   - Build on each other's points: "Right, and...", "Exactly, plus..."
+   - Finish each other's thoughts sometimes
+   - Ask clarifying questions mid-explanation: "Wait, how?", "What do you mean?", "Like in what way?"
+   - Cut in with reactions: "Okay that's huge", "Oh I love that"
+
+5. **ADD PERSONALITY:**
+   - Occasional light humor (not forced jokes, just playful moments)
+   - Personal asides: "I love that," "This is my favorite part,"
+   - Vary sentence length—short punchy sentences AND longer explanations
+   - Sound human, not like a script
+
+6. **NO PODCAST CLICHÉS:**
+   - NEVER say: "Welcome to...", "Let's dive in", "Before we wrap up", "As we mentioned", "Moving on to", "Let's talk about", "In conclusion"
+   - Don't announce sections: "Now let's discuss the methodology..."
+   - Don't summarize what you just said unless it's for genuine clarity
+   - Don't do formal intros or transitions
+   - Just START mid-conversation, as if we dropped into an ongoing chat
+   - Just have the conversation naturally—the outline is your guide but invisible to listeners
+
+7. **MAKE IT STICKY:**
+   - Lead with something surprising or counterintuitive
+   - Build tension: "Here's the crazy part...", "But wait, there's a problem..."
+   - End with a thought-provoking question or "mind-blown" moment
+   - Make listeners want to tell someone else about this
+
+8. **MAKE SURE LISTENERS ACTUALLY LEARN SOMETHING:**
+   - After explaining a complex concept, have {host_a_name} paraphrase it back: "So what you're saying is..." or "Okay, so if I understand right..."
+   - This confirms understanding for the listener
+   - Break down multi-step processes: "First... then... and finally..."
+   - Use concrete numbers and examples when they help: "like, we're talking about millions of calculations per second" not just "lots of calculations"
+   - Connect new concepts to things explained earlier in the episode
+   - Avoid information overload—it's better to explain 3 things well than 10 things poorly
+   - When {host_b_name} catches themselves using jargon, have them self-correct: "Sorry, what I mean is..."
+
+9. **NATURAL ENDING:**
+   - After discussing the research, include 1-2 lines of casual wrap-up
+   - Examples: "Thanks for breaking that down, Jordan!", "Always a pleasure, Alex. Catch you next time!"
+   - Keep it brief and natural - like friends ending a chat
+   - This helps the episode fade out smoothly before outro music
+
+**Length:** Approximately {max_words} words (1000-1200 for 5 minutes)
+
+Now write the script. Make it sound REAL:

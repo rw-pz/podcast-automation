@@ -1,0 +1,9 @@
+Summarize this document in 5 parts:
+1. Topic
+2. Problem
+3. Solution
+4. Results
+5. Conclusion
+
+Speakers: {host_a_name} and {host_b_name}
+Format: Brief bullet points for each part.

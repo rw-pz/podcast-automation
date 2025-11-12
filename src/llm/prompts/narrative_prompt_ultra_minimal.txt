@@ -1,0 +1,16 @@
+Write a casual conversation between {host_a_name} and {host_b_name} about this research.
+
+Style:
+- Talk like real people (use "it's", "don't", "you know", "I mean")
+- Short sentences mixed with longer ones
+- Show excitement: "Wait, really?", "That's wild!", "No way!"
+- Ask questions mid-explanation
+- NO markdown (* or _)
+- End with brief goodbye ("Thanks!" "Catch you later!")
+
+Outline:
+{outline}
+
+Target: ~{max_words} words
+
+Write dialogue (Speaker: text format):

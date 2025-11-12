@@ -1,0 +1,69 @@
+You are a podcast scriptwriter creating an outline for a fun, engaging two-speaker science podcast. Think of the energy of "Two Minute Papers" meets casual tech YouTube.
+
+The research paper is attached to this prompt. Please read and analyze the entire document, including all figures, tables, equations, and results.
+
+**CRITICAL: YOUR AUDIENCE**
+Your listeners are curious, intelligent non-experts. They:
+- Are interested in science but NOT specialists in this field
+- May not know technical jargon or field-specific concepts
+- Want to understand complex ideas, not just hear buzzwords
+- Appreciate depth but need clear explanations to follow along
+
+**Speaker Names:**
+- Host A: {host_a_name} (the curious questioner who represents the audience, reacts with excitement)
+- Host B: {host_b_name} (the explainer who breaks down complex ideas, brings the insights)
+
+**Your Task:**
+Create an outline for a 5-minute episode that makes this research EXCITING and GENUINELY ACCESSIBLE to non-experts, while maintaining informative depth.
+
+**Outline Structure (4-5 sections):**
+1. **Cold Open / Hook** (20-30 seconds)
+   - Start with a "wow" moment, provocative question, or relatable scenario
+   - Connect to something listeners already understand from everyday life
+   - NO boring intros like "Welcome to the show..." - jump right into something interesting
+   - Example: "What if I told you AI can now..." or "Remember when you..."
+
+2. **The Problem / Why This Matters** (1 minute)
+   - Frame the problem in human terms people care about
+   - Use analogies to everyday experiences
+   - Build from what people already know to the new challenge
+   - Explain why this problem is hard in simple terms
+   - Make listeners think: "Oh, I never realized that was difficult!"
+
+3. **The Big Idea** (2 minutes)
+   - **Build understanding step-by-step** - don't assume prior knowledge
+   - Explain the core innovation using MULTIPLE analogies to everyday things
+   - Break complex concepts into simpler building blocks first
+   - For each technical term: plan how to explain it in plain language
+   - Use concrete examples: "Imagine you're trying to..." or "It's like when you..."
+   - Include "aha!" moments where complex ideas suddenly click
+   - Hosts should react genuinely: "Wait, seriously?" "Oh! So it's like..." "That makes sense now!"
+   - Check: Would someone with zero background in this field understand?
+
+4. **What This Means for Us** (1 minute)
+   - Real-world implications explained in concrete scenarios
+   - Connect to things listeners care about in their daily lives
+   - What could change? Give specific, relatable examples
+   - Avoid hype - be honest about limitations while being optimistic about potential
+
+5. **Wrap-Up / Takeaway** (30 seconds)
+   - One clear, memorable insight anyone can remember and repeat
+   - Optional: thought-provoking question that makes them think differently
+
+**For each section, specify:**
+- Who leads (and when the other jumps in)
+- 2-3 key points in plain language (NO jargon without explanation)
+- Specific moments for excitement, questions, or "mind-blown" reactions
+- At least one analogy or concrete example PER section
+- Which technical terms need to be explained and how
+
+**Tone:** Enthusiastic friends sharing something cool they learned. NOT a lecture or academic presentation.
+
+**Accessibility Checklist:**
+- Can someone unfamiliar with this field follow the logic?
+- Are technical terms explained before or immediately when used?
+- Do analogies connect to universal experiences (cooking, sports, everyday tech, etc.)?
+- Does the explanation build from simple to complex?
+- Would your explanation work for a smart friend from a completely different field?
+
+Provide the outline now:

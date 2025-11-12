@@ -1,0 +1,242 @@
+# 🤖 arXiv API Access
+
+arXiv offers **public API access** to maximize openness and interoperability. Many projects use this option without becoming official arXivLabs collaborations.
+
+---
+
+## Commercial Projects
+
+Commercial projects using arXiv’s APIs should **review the relevant documentation first**. Before starting, you should:
+
+- Read about our **public APIs** or other bulk data pipelines.
+- Review **arXiv's brand use guidelines**.
+- Consider becoming an **arXiv affiliate**.
+
+This includes any project created as a product for sale.
+
+---
+
+## Independent, Noncommercial, and Open Access Projects
+
+Independent, noncommercial, and open access projects that:
+
+- utilize **arXiv’s public APIs**
+- **do not require assistance** from arXiv
+- **do not use the names** “arXiv”, “arXiv.org”, “arXiv Labs”, “arXivLabs”, or associated logos, web addresses, or colors
+- are **free, open access, and/or intended for research or educational purposes**
+
+...are considered **entirely independent** from arXiv. However, please **acknowledge arXiv data usage** with the following statement:
+
+> “Thank you to arXiv for use of its open access interoperability.”
+
+---
+
+## For All API Users
+
+- Familiarize yourself with **arXiv’s API Terms of Use**.
+- Review the **API Basics** and the **API User Manual**.
+- **Acknowledge arXiv data usage** on your product:  
+  “Thank you to arXiv for use of its open access interoperability.”
+- **Do not brand** your project with arXiv’s names (“arXiv”, “arXiv.org”, “arXiv Labs”, “arXivLabs”) or use associated logos, web addresses, or colors in a manner that implies arXiv’s endorsement.
+- Join the **arXiv API user community** to learn, ask questions, and share information about your project.
+- Review these **additional resources**: arXiv’s identifier scheme, bulk data access information, and the Open Archives Initiative.
+- **Collaboration:** If your project benefits the arXiv community and requires **significant assistance** from arXiv staff, learn how to apply to become an **arXivLabs collaborator**.
+
+---
+
+# Terms of Use for arXiv APIs
+
+Our mission: **rapid dissemination of scientific results at no cost** to authors or readers. Our APIs—**OAI-PMH interface, RSS feeds, legacy arXiv API, bulk data downloads, SWORD bulk deposit API**—advance that mission.
+
+**By using arXiv APIs, you agree to the terms and conditions below.**
+
+### Key Terms
+
+- **Copyright:**  
+  E-prints from arXiv are subject to copyright. Redistribution requires permission from the copyright holder (author(s) or publisher).  
+  **arXiv is not the copyright holder.**
+    - Most e-prints use the **arXiv.org non-exclusive right to distribute**.  
+    - A subset uses a **Creative Commons license**.  
+    - More info: [arXiv License Info](https://arxiv.org/help/license)
+- **Metadata:**  
+  You are free to use **descriptive metadata<sup>1</sup>** about arXiv e-prints under the terms of **Creative Commons Universal (CC0 1.0) Public Domain Declaration**.
+- **Conduct:**  
+  You agree to abide by the **arXiv Code of Conduct**. Violations may result in access being revoked.
+- **Limitations & Security:**  
+  Respect **rate limits** and authorization mechanisms. Attempts to circumvent limits or threaten the platform (illegally or unethically) may result in restricted access.
+- **Changes to API:**  
+  arXiv may change APIs, causing compatibility issues. Advance notice is provided via *arXiv News* and the *arXiv API group*, but **you** must track and adapt.
+- **Data Collection:**  
+  arXiv collects some private information (name, email) for support. See the **arXiv Privacy Policy**.
+
+---
+
+## Limitations
+
+### Rate Limits
+
+Limits apply to **all machines under your control**. Do **not** increase the number of machines to evade limits. Contact support if you require higher rates.
+
+- For **legacy APIs** (OAI-PMH, RSS, arXiv API), make **no more than one request every three seconds**, and only **one connection at a time**.
+- Limits may change in the future.
+
+---
+
+## Things You Can (and Should!) Do
+
+- Retrieve, store, transform, and share **descriptive metadata** about arXiv e-prints.
+- Retrieve, store, and use arXiv e-prints' content for your own **personal** or **research** purposes.
+- Provide tools/services enabling users to discover or be notified about arXiv e-prints.  
+  Examples:
+  - Better search interfaces
+  - Notification mobile apps
+  - Topic visualizations over time
+  - Citation graphs
+- Build other interfaces to help users interact with arXiv in new/ useful ways.
+- **Direct users to arXiv.org** to get e-print content (PDF, source files, etc). Link to **abstract pages** when possible.
+
+---
+
+## Things You Must Not Do
+
+- **Store and serve arXiv e-prints** (PDFs, source files, other content) from your servers, **unless** you have copyright holder permission or the license allows it.
+- **Represent your project as endorsed or supported by arXiv.org** without permission.
+- **Circumvent rate limits.**
+- **Use someone else’s credentials** to access arXiv APIs.
+
+> If you have questions, please contact our user support team through the arXiv user support portal.
+>
+> <sup>1</sup> *Descriptive metadata includes discovery/identification info such as title, abstract, authors, identifiers, classification terms.*
+
+---
+
+# arXiv API Basics
+
+The API lets you access **all arXiv data, search, and linking facilities** with an easy-to-use programmatic interface.
+
+- Review the **Terms of Use for arXiv APIs** before use.
+- For news and questions, see the **arxiv-api group**.
+
+## About the arXiv API
+
+The **Cornell University e-print arXiv** is a submission and retrieval system for the physics, math, and computer science communities—an **open-access** repository facilitating scholarly communication.
+
+The API allows **programmatic access** to arXiv's e-print content and metadata, lowering the barrier for developers.
+
+## Quickstart
+
+API calls are made via **HTTP GET or POST** requests to a URL.
+
+**Example URL:**  
+```
+http://export.arxiv.org/api/query?search_query=all:electron
+```
+
+This retrieves results matching the query `all:electron`. Any web-enabled client can access this (browser, web library).  
+**No arXiv-supplied software is required.**
+
+> For details, see **Using the arXiv API** or the **User's Manual**.
+
+## Using the arXiv API
+
+The arXiv API is HTTP-based. The main access is via a URL with your search parameters.
+
+**Example URL with parameters:**  
+```
+http://export.arxiv.org/api/query?search_query=all:electron&start=0&max_results=10
+```
+
+- This fetches the **first ten results** for the query `all:electron`.
+- Results are returned in **Atom 1.0 format** (an XML-based format).
+
+Tip: Use a browser to construct API URLs (Firefox displays Atom cleanly) before coding. Find more in the **User's Manual**.
+
+### Supported Languages (with Libraries)
+
+| Language | Library/Method      | Example Link |
+|----------|---------------------|--------------|
+| Perl     | `XML::Atom`         | (example)    |
+| Python   | `feedparser`        | (example)    |
+| Ruby     | `feedtools`         | (example)    |
+| PHP      | `SimplePie`         | (example)    |
+
+> If your favorite language isn’t listed, write us with an example!
+
+### Code Snippets
+
+Examples calling the API and printing Atom results:
+
+**Perl**
+```perl
+use LWP;
+use strict;
+
+my $url = 'http://export.arxiv.org/api/query?search_query=all:electron&start=0&max_results=1';
+my $browser = LWP::UserAgent->new();
+my $response = $browser->get($url);
+print $response->content();
+```
+
+**Python**
+```python
+import urllib, urllib.request
+url = 'http://export.arxiv.org/api/query?search_query=all:electron&start=0&max_results=1'
+data = urllib.request.urlopen(url)
+print(data.read().decode('utf-8'))
+```
+
+**Ruby**
+```ruby
+require 'net/http'
+require 'uri'
+url = URI.parse('http://export.arxiv.org/api/query?search_query=all:electron&start=0&max_results=1')
+res = Net::HTTP.get_response(url)
+print res.body
+```
+
+**PHP**
+```php
+<?php
+$url = 'http://export.arxiv.org/api/query?search_query=all:electron&start=0&max_results=1';
+$response = file_get_contents($url);
+print_r($response);
+?>
+```
+
+## arXiv API Documentation
+
+- **API User's Manual**: interface and Atom format details
+- **API Basics**: intro and links to docs
+- **arxiv-api discussion list**: community questions/answers
+
+## Community
+
+We’d love to know how you’re using the arXiv API.
+
+- Send us an email via the **mailing list** with your project, language/library used, and project URL. We'll post a link from this page.
+- Join our **mailing list**—the best way to learn and get help, as feedback helps us improve the service.
+
+### Projects Using the API
+
+- OpenWetWare's Mediawiki Installation
+- Sonny Software's Bookends Reference Manager for OSX
+- arXiv Droid - arXiv app for Android
+- Retrieve Bibliographic arXiv Information
+- The snarXiv
+- daily arXiv by categories
+- PaperRater.org—open review & social reading of scientific publications
+- ArXiv Analytics—discussion portal for arXiv eprints
+- Bibcure—keeps bibtex up to date & normalized, bulk downloads
+- biblio.el—downloads BibTeX entries from arXiv and more in Emacs
+- Lib arXiv—iOS app
+- arxivist.com
+
+### Helping Out
+
+We welcome changes to docs, code examples, apps, and general feedback via the mailing list.
+
+### Mailing List
+
+To join, visit our **arxiv-api groups page**. Everyone is welcome.
+
+---

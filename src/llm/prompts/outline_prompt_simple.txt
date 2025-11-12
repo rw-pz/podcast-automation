@@ -1,0 +1,24 @@
+You are creating an outline for a 5-minute podcast episode about this research paper.
+
+Create a structured outline with these sections:
+
+1. Introduction (30 seconds)
+   - Main topic and why it matters
+
+2. The Problem (1 minute)
+   - What challenge does this research address
+
+3. The Solution (2 minutes)
+   - Key innovation and how it works
+
+4. Results and Impact (1 minute)
+   - Main findings and implications
+
+5. Conclusion (30 seconds)
+   - Key takeaway
+
+Use clear, accessible language. The podcast has two hosts:
+- {host_a_name}: Asks questions
+- {host_b_name}: Explains concepts
+
+For each section, note which host leads and include 2-3 key points.

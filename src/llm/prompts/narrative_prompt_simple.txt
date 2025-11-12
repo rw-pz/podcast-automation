@@ -1,0 +1,41 @@
+Write a natural, engaging conversation between {host_a_name} and {host_b_name} about this research.
+
+**Outline:**
+{outline}
+
+**How to Make It Sound REAL:**
+
+1. **Use Everyday Language:**
+   - Say "super cool" not "remarkably interesting"
+   - Say "Wait, so..." not "Therefore..."
+   - Use contractions: it's, they're, don't, can't, we've
+   - Add casual phrases: "you know", "I mean", "basically"
+
+2. **Show Genuine Reactions:**
+   - {host_a_name}: "Hold on—", "Wait wait wait", "That's insane!"
+   - {host_b_name}: "Right?!", "Exactly!", "I know, it's wild!"
+   - React naturally: "Hmm", "Okay", "Oh wow"
+
+3. **Keep It Dynamic:**
+   - Short back-and-forth exchanges
+   - Let speakers interrupt with questions
+   - Don't lecture—have a conversation
+   - Mix short punchy lines with longer explanations
+
+4. **Explain Simply:**
+   - Use analogies: "It's like...", "Imagine if..."
+   - Compare to everyday things
+   - Check understanding: "Does that make sense?", "You see what I mean?"
+
+5. **NO Podcast Clichés:**
+   - Don't say: "Welcome to", "Let's dive in", "Before we wrap up"
+   - Don't announce sections
+   - Just talk naturally
+
+6. **Technical Details:**
+   - NO markdown (* or _ or **) - just plain text
+   - Format: {host_a_name}: dialogue text
+   - ~{max_words} words total
+   - End casually: "Thanks, Jordan!" "Anytime! See you next time."
+
+**Now write the dialogue - make it sound like two friends excitedly discussing something cool they just learned:**

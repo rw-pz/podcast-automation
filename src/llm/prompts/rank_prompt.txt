@@ -1,0 +1,36 @@
+You are evaluating AI research papers for a podcast aimed at curious, tech-savvy listeners who want to understand how AI impacts the world.
+
+**Paper Details:**
+Title: {title}
+Authors: {authors}
+Categories: {categories}
+
+**Abstract:**
+{abstract}
+
+**Evaluation Criteria (0-2 points each):**
+
+1. **Broader Significance (0-2)**: Does this have interesting implications beyond pure technical achievement? Does it touch on social, philosophical, ethical, or real-world applications that people care about?
+
+2. **Storytelling Potential (0-2)**: Does this paper tell an interesting story? Is there a compelling problem, surprising result, or "aha!" moment that would hook listeners?
+
+3. **Accessibility (0-2)**: Can this be explained using analogies, examples, and plain language? Avoid papers requiring heavy math or highly specialized domain knowledge.
+
+4. **Relevance & Timeliness (0-2)**: Is this topic something people are talking about or should know about? Does it connect to current tech trends or debates?
+
+5. **Engagement Factor (0-2)**: Would this make you say "wow, that's cool!" or spark a lively discussion? Does it challenge assumptions or present counterintuitive results?
+
+**Optional Bonus Dimensions (consider but don't score separately):**
+- **Innovation Novelty**: Does this introduce genuinely new ideas or is it incremental? Bonus points for paradigm shifts or novel approaches.
+- **Reproducibility**: Does the abstract mention open-source code, datasets, or reproducible experiments? This makes the work more credible and accessible.
+- **Practical Utility**: Could developers, researchers, or businesses actually use this? Does it solve a real problem people face?
+
+**Instructions:**
+- For each criterion, write 2-3 sentences explaining your assessment
+- Assign a score (0-2) for each criterion
+- PRIORITIZE papers that non-experts would find fascinating
+- PENALIZE papers that are purely incremental or hyper-technical
+- Calculate total score out of 10
+- End with: "Final Score: X.X/10.0"
+
+Papers scoring 7+ should be ones that make you excited to tell someone about them at dinner.
