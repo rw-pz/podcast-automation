@@ -295,20 +295,30 @@ class PipelineOrchestrator:
         max_paper_title_len = 100 - len(config.PODCAST_TITLE) - 3  # Account for " - "
         paper_title_truncated = paper['title'][:max_paper_title_len] if len(paper['title']) > max_paper_title_len else paper['title']
         title = f"{config.PODCAST_TITLE} - {paper_title_truncated}"
-        description = f"""
-AI Research Digest - Episode about: {paper['title']}
+
+        # Format abstract - show full text if reasonable length, otherwise truncate
+        # YouTube description limit is 5000 chars, so we have plenty of room
+        abstract_text = paper['abstract']
+        max_abstract_len = 2000  # Keep abstract reasonable while allowing full content
+        if len(abstract_text) > max_abstract_len:
+            abstract_text = abstract_text[:max_abstract_len] + "..."
+
+        # Format authors list - show first 5 authors, then "et al." if more
+        authors_list = paper['authors'][:5]
+        authors_text = ', '.join(authors_list)
+        if len(paper['authors']) > 5:
+            authors_text += ', et al.'
+
+        description = f"""{config.PODCAST_TITLE} - Episode about: {paper['title']}
 
 ArXiv ID: {paper['arxiv_id']}
-Authors: {', '.join(paper['authors'][:3])}
+Authors: {authors_text}
 
-Abstract:
-{paper['abstract'][:500]}...
+Abstract: {abstract_text}
 
 Paper URL: https://arxiv.org/abs/{paper['arxiv_id']}
-
----
-Thank you to arXiv for use of its open access interoperability.
-"""
+--
+Thank you to arXiv for use of its open access interoperability."""
 
         video_id = uploader.upload_video(
             video_path,

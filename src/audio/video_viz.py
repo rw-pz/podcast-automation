@@ -102,11 +102,14 @@ class VideoVisualizer:
             print(f"Generating background image for topic: {topic}")
 
             # Create a prompt that's abstract and visually appealing
+            # Give AI more creative freedom to generate diverse backgrounds
             prompt = (
-                f"Create an abstract, artistic background image related to: {topic}. "
-                f"Style: modern, minimalist, with soft gradients and geometric shapes. "
-                f"Colors: blues, purples, and teals. Suitable as a podcast video background. "
-                f"No text or words in the image."
+                f"Create a unique, abstract artistic background inspired by the concept: {topic}. "
+                f"Be creative and diverse in your interpretation - use colors, patterns, and visual metaphors "
+                f"that relate to this topic. Style can vary: could be minimalist, bold, organic, geometric, "
+                f"fluid, or cosmic - whatever best captures the essence of the subject. "
+                f"Make it visually striking and suitable as a podcast video background. "
+                f"No text, words, or readable symbols in the image."
             )
 
             # Initialize client with API key (nano-banana pattern)
